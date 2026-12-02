@@ -9,7 +9,7 @@
 ---
 
 ## 👨‍💻 About Me
-I'm Dulshan Gunarathna, a 3rd-year Computer Science undergraduate at the University of Colombo School of Computing (UCSC).
+I'm Dulshan Gunarathna.
 
 💡 Passionate about Machine Learning and Generative AI, with growing expertise in:  
 - 📊 Data Science & Data Analytics  
