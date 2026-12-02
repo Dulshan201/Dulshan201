@@ -9,7 +9,7 @@
 ---
 
 ## 👨‍💻 About Me
-I'm Dulshan Gunarathna.
+I'm Dulshan Gunarathna
 
 💡 Passionate about Machine Learning and Generative AI, with growing expertise in:  
 - 📊 Data Science & Data Analytics  
